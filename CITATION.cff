@@ -5,6 +5,11 @@ type: software
 authors:
   - family-names: "Rodrigues"
     given-names: "Lucas Farias"
+    orcid: "https://orcid.org/0009-0006-5816-4771"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25548308"
+    description: "Archived dataset, manuscript, and donor bundles for version 1.0.0"
 version: "1.0.0"
 date-released: "2026-12-22"
 license: "MIT"

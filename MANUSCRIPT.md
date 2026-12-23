@@ -1,6 +1,8 @@
 # Single-Gene `CXCL13` Shows Moderate Discrimination Without Significant Gain From Complex Signatures or Linear LOCO Models in a Multi-Cancer Single-Cell Immunotherapy Benchmark
 
-**Author:** Lucas Farias Rodrigues
+**Author:** Lucas Farias Rodrigues ([ORCID](https://orcid.org/0009-0006-5816-4771))
+
+**Research archive (v1.0.0):** [DOI 10.5281/zenodo.25548308](https://doi.org/10.5281/zenodo.25548308)
 
 ## Abstract
 
@@ -205,7 +207,7 @@ Per-cohort AUROCs used exact Mann-Whitney U with midrank ties. Because Hanley-Mc
 
 ## 5. Data and Code Availability
 
-Summary CSV/JSON tables, curated clinical metadata tables, locked signatures, calibrated revision outputs, figures (`PNG` + `PDF`), and standalone figure/verification scripts (`scripts/make_figures.py`, `scripts/verify_numbers.py`) are packaged in this repository. Re-running `scripts/run_extra_checks.py` and `scripts/run_calibrated_checks.py` requires the `30` compact donor bundles (`77.54 MB`, stored locally in `../study-4a-v2-loco/processed/`; override via `LOCO_PROCESSED_DIR`; planned for Zenodo deposit with SHA256 checksums upon public preprint release). Raw scRNA-seq matrices (`~46.5 GB`) remain at their original open-access GEO and Figshare URLs cataloged in `data/README.md`.
+Summary CSV/JSON tables, curated clinical metadata tables, locked signatures, calibrated revision outputs, figures (`PNG` + `PDF`), and standalone figure/verification scripts (`scripts/make_figures.py`, `scripts/verify_numbers.py`) are packaged in this repository. Re-running `scripts/run_extra_checks.py` and `scripts/run_calibrated_checks.py` requires the `30` compact donor bundles (`77.54 MB`, stored locally in `../study-4a-v2-loco/processed/`; override via `LOCO_PROCESSED_DIR`; archived with SHA-256 checksums at [Zenodo](https://doi.org/10.5281/zenodo.25548308) and in the [v1.0.0 GitHub Release](https://github.com/birnayt/io-sc-loco-benchmark/releases/tag/v1.0.0)). Raw scRNA-seq matrices (`~46.5 GB`) remain at their original open-access GEO and Figshare URLs cataloged in `data/README.md`.
 
 ## 6. References
 

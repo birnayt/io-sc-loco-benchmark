@@ -2,7 +2,11 @@
 
 **Multi-Cancer Donor-Level Leave-One-Cohort-Out (LOCO) Benchmark of Single-Cell Immunotherapy Signatures**
 
-**Author:** Lucas Farias Rodrigues
+**Author:** Lucas Farias Rodrigues ([ORCID](https://orcid.org/0009-0006-5816-4771))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25548308.svg)](https://doi.org/10.5281/zenodo.25548308)
+
+**Archived dataset and preprint (v1.0.0):** [Zenodo](https://doi.org/10.5281/zenodo.25548308) | [GitHub Release](https://github.com/birnayt/io-sc-loco-benchmark/releases/tag/v1.0.0). Cite the versioned DOI for the archived manuscript, donor bundles, and checksums.
 
 This open benchmark evaluates whether published multi-gene immune-state signatures and tested cross-cohort linear/top-K LOCO models outperform single-gene and cell-fraction baselines across **10 independent, open-access, pre-treatment 10x single-cell RNA-seq immunotherapy cohorts** (`187` IO or IO-combination donors: `104 R / 83 NR`, `1,091,107` cells across 6 cancer types), **`25` non-randomized comparator donors** (`148,053` cells, including `18` TNBC chemotherapy-only donors), and **`4` separated Tier 2 sensitivity cohorts** (`7` split bundles, `257,135` cells; **`1,496,295` total harmonized cells**).
 
