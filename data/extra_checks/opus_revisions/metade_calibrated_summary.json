@@ -1,0 +1,36 @@
+{
+  "n_shared": 12921,
+  "all_fdr05_unfilt": 27,
+  "all_elig_genes": 10020,
+  "all_fdr05_filt": 14,
+  "imm_fdr05_unfilt": 1,
+  "imm_elig_genes": 9673,
+  "imm_fdr05_filt": 1,
+  "tnk_fdr05_unfilt": 1,
+  "tnk_elig_genes": 9336,
+  "tnk_fdr05_filt": 1,
+  "top10_all_R_filt": [
+    "CXCL13",
+    "SIRPG",
+    "SARDH",
+    "TOX2",
+    "ZBTB32",
+    "TNFRSF18",
+    "GNG4",
+    "ZBED2",
+    "SLC27A2",
+    "PDCD1"
+  ],
+  "top10_all_NR_filt": [
+    "TRIQK",
+    "RAB3D",
+    "TCEAL1",
+    "CYB561",
+    "CUEDC1",
+    "ANO10",
+    "KIAA1522",
+    "DOCK1",
+    "DST",
+    "ACVR1B"
+  ]
+}

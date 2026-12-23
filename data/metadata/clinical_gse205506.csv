@@ -1,0 +1,20 @@
+patient,arm,anatomical_location,biopsy_site,mmr_defect,msi_status,stage,sex,age,has_pre_tumor,has_post_tumor,has_post_normal,response_raw,response,endpoint_type,source,pre_gsm,pre_sample_code
+P12,Anti-PD-1,Hepatic flexure of colon,Colon,"MLH1, PMS2",MSI-H,cT4aN0M0-IIB,M,67,False,True,True,non-pCR,NR,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,,
+P15,Anti-PD-1,Ascending colon,Colon,MSH6,NA,cT4aN1M0-IIIB,F,58,False,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,,
+P17,Anti-PD-1,Descending colon,Colon,PMS2,MSI-H,cT4aN1M0-IIIB,M,62,False,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,,
+P18,Anti-PD-1,Transverse colon,Colon,"MLH1, PMS2",NA,cT4bN2M0-IIIC,F,31,False,True,True,non-pCR,NR,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,,
+P23,Anti-PD-1,Sigmoid colon,Colon,MSH6,MSI-H,cT4aN2M0-IIIC,M,38,True,False,False,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213971,233
+P27,Anti-PD-1,Transverse colon,Colon,PMS2,NA,cT4bN2M0-IIIC,F,67,True,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213980,273
+P28,Anti-PD-1,Sigmoid colon,Colon,"MSH2, MSH6",NA,cT4bN2M0-IIIC,M,57,True,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213983,283
+P29,Anti-PD-1,Ascending colon,Colon,"MSH2, MSH6",NA,cT4bN2M0-IIIC,M,36,False,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,,
+P30,Anti-PD-1,Ascending colon,Colon,MSH2,MSI-H,cT3N2M0-IIIB,M,45,True,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213988,303
+P31,Anti-PD-1,Hepatic flexure of colon,Colon,"MSH2, MSH6",MSI-H,cT4aN2M0-IIIC,M,53,True,True,True,non-pCR,NR,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213991,313
+P11,Anti-PD-1+celecoxib,Hepatic flexure of colon,Colon,"MLH1, PMS2",MSI-H,cT4aN1M0-IIIB,M,65,False,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,,
+P14,Anti-PD-1+celecoxib,Transverse colon,Colon,MSH6,MSI-H,cT4aN2M0-IIIC,M,50,False,True,False,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,,
+P19,Anti-PD-1+celecoxib,Sigmoid colon,Colon,"MLH1, PMS2",NA,cT4aN2M0-IIIC,M,26,False,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,,
+P21,Anti-PD-1+celecoxib,Rectum,Rectum,"MLH1, PMS2",NA,cT3N1M0-IIIB,F,52,True,True,False,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213970,213
+P24,Anti-PD-1+celecoxib,Ascending colon,Colon,PMS2,MSI-H,cT4aN2M0-IIIC,F,45,True,True,False,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213973,243
+P25,Anti-PD-1+celecoxib,Ascending colon,Colon,PMS2,MSI-H,cT4bN2M0-IIIC,F,69,True,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213976,253
+P26,Anti-PD-1+celecoxib,Hepatic flexure of colon,Colon,PMS2,NA,cT3N2M0-IIIB,F,45,False,True,False,non-pCR,NR,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,,
+P32,Anti-PD-1+celecoxib,Transverse colon,Colon,MSH2,MSI-H,cT4bN2M0-IIIC,M,33,True,True,True,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213994,323
+P33,Anti-PD-1+celecoxib,Rectum,Rectum,MSH2,MSI-H,cT4bN2M0-IIIC,M,37,True,False,False,pCR,R,pathologic_pCR,Li_et_al_CancerCell_2023_S153561082300137X_mmc2_TableS1,GSM6213995,333

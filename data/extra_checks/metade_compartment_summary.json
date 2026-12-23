@@ -1,0 +1,60 @@
+{
+  "k_cohorts": 9,
+  "n_shared_genes": 12921,
+  "fdr05_all": 322,
+  "fdr10_all": 765,
+  "fdr05_imm": 9,
+  "fdr10_imm": 59,
+  "fdr05_tnk": 45,
+  "fdr10_tnk": 130,
+  "pearson_z_all_vs_imm": 0.8701,
+  "pearson_z_all_vs_tnk": 0.539,
+  "top10_imm_R": [
+    "CXCL13",
+    "DBH-AS1",
+    "ANKRD35",
+    "SARDH",
+    "SIRPG",
+    "ZBTB32",
+    "TOX2",
+    "BHLHE40-AS1",
+    "ZBED2",
+    "TNFRSF18"
+  ],
+  "top10_imm_NR": [
+    "REPS2",
+    "HOXA9",
+    "TRIQK",
+    "FOS",
+    "SGK3",
+    "CYP46A1",
+    "KLF5",
+    "ARMCX1",
+    "C11orf74",
+    "TCEAL1"
+  ],
+  "top10_tnk_R": [
+    "CXCL13",
+    "GLDC",
+    "SARDH",
+    "ZBTB32",
+    "SYCE3",
+    "SLC27A2",
+    "DBH-AS1",
+    "SIRPG",
+    "IP6K2",
+    "STAMBP"
+  ],
+  "top10_tnk_NR": [
+    "SBF2",
+    "TANC2",
+    "SH2B3",
+    "RNF130",
+    "NHSL2",
+    "TMEM71",
+    "SORL1",
+    "MYBL1",
+    "DHRS3",
+    "SLC4A4"
+  ]
+}

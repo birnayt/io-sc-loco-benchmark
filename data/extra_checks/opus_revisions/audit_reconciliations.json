@@ -1,0 +1,11 @@
+{
+  "bassez_minus_tier1_dl": {
+    "A::CXCL13": 0.191,
+    "A::Simple3_IFNG_CXCL13_CD274": 0.178,
+    "B::IRAT_CXCL13_T": 0.227,
+    "A::IFNG": 0.289,
+    "A::CD274": 0.243,
+    "B::Ayers_2017_GEP18": 0.205,
+    "B::TLS_12gene_Bcell": 0.187
+  }
+}

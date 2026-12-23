@@ -1,0 +1,23 @@
+patient,arm,biopsied_lesion,age,stage,pdl1_status,tils_pct,tumor_pre,tumor_post,tumor_prog,blood_pre,blood_post,blood_prog,target_rel_change,biopsy_rel_change,recist,response,ttp_months,source
+P019,anti-PDL1+Chemo,Lymph Node,45,rcTxN3M1,+,90,Y,Y,,Y,Y,,-0.67,-0.667,PR,R,23.6+,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P010,anti-PDL1+Chemo,Lung,33,rcT4NxM1,+,80,Y,N,,Y,Y,Y,-0.63,-0.62,PR,R,7.5,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P012,anti-PDL1+Chemo,Lymph Node,47,rcTxN2M0,+,70,Y,Y,,Y,Y,,-0.46,-0.46,PR,R,7.7+,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P007,anti-PDL1+Chemo,Lymph Node,50,rcTxNxM1,-,N,Y,N,Y,Y,Y,Y,-0.45,-0.45,PR,R,3.4,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P017,anti-PDL1+Chemo,Lymph Node,57,cT2N2M1,-,1,Y,Y,,Y,Y,,-0.22,-0.22,SD,NR,7.5,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P001,anti-PDL1+Chemo,-,34,rcTxNxM1,+,30,N,N,,Y,Y,,0,-,SD,NR,14.8,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P002,anti-PDL1+Chemo,Chest Wall,59,rcT4NxM0,+,50,Y,Y,,Y,Y,Y,0,0,SD,NR,7.2,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P014,anti-PDL1+Chemo,-,48,rcTxNxM1,-,N,N,N,,Y,Y,,0,-,SD,NR,15,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P004,anti-PDL1+Chemo,Chest Wall,45,rcT4NxM0,-,N,Y,N,,Y,Y,Y,0.09,0.09,SD,NR,3.4,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P005,anti-PDL1+Chemo,Liver,52,rcTxNxM1,-,10,Y,Y,,Y,Y,,0.09,0.01,SD,NR,3.4,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P016,anti-PDL1+Chemo,Chest Wall,32,rcT4NxM1,-,1,Y,Y,,Y,Y,Y,0.167,0.167,SD,NR,3.1,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P022,Chemo,Breast,55,cT2N2M1,,2,Y,Y,,Y,Y,,-0.848,-0.848,PR,R,2.9+,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P011,Chemo,-,58,rcTxNxM1,,<1,N,N,,Y,Y,,-0.67,-,PR,R,13.4,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P020,Chemo,Breast,34,cT2N2M0,,20,Y,Y,,Y,Y,,-0.553,-0.553,PR,R,3.6+,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P008,Chemo,Lung,64,rcTxNxM1,,1,N,N,,Y,Y,Y,-0.32,-0.32,PR,R,7.2,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P013,Chemo,Liver,51,rcTxNxM1,,<1,Y,Y,Y,Y,Y,Y,-0.3,-0.3,PR,R,4.2,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P025,Chemo,Breast,53,cT2N1M0,,10,Y,Y,,Y,Y,,-0.231,-0.231,SD,NR,2,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P018,Chemo,Breast,44,cT2N2M0,,5,Y,Y,,Y,Y,,-0.091,-0.091,SD,NR,2+,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P023,Chemo,Breast,38,cT2N2M0,,20,Y,Y,,Y,Y,,0.026,0.026,SD,NR,2.6+,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P024,Chemo,Breast,50,cT2N2M0,,2,N,N,,Y,Y,,0.36,0.36,PD,NR,1.1,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P003,Chemo,Chest Wall,38,rcT4NxM1,,<1,N,Y,,N,N,,2.6,7.91,PD,NR,1.8,Zhang_et_al_CancerCell_2021_mmc2_TableS1
+P028,Chemo,-,62,cT2N2M0,,N,N,N,,Y,N,,-,-,-,NA,0.8+,Zhang_et_al_CancerCell_2021_mmc2_TableS1

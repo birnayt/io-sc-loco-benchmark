@@ -1,0 +1,30 @@
+gsm,title,patient,tissue,cell type,group,treatment,response,biopsy_site,sample_tag,arm,endpoint_type,source
+GSM8256541,"P037, Pre-treatment, scRNA-seq",P037,Breast,Immune cells,Pre-treatment,Nab-paclitaxel,R,Breast,P037,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256543,"P038, Pre-treatment, scRNA-seq",P038,Breast,Immune cells,Pre-treatment,Nab-paclitaxel,R,Breast,P038,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256545,"P041, Pre-treatment, scRNA-seq",P041,Breast,Immune cells,Pre-treatment,Nab-paclitaxel,R,Breast,P041,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256547,"P032, Pre-treatment, scRNA-seq",P032,Liver,Immune cells,Pre-treatment,Nab-paclitaxel,R,Liver,P032,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256548,"P039, Pre-treatment, scRNA-seq",P039,Breast,Immune cells,Pre-treatment,Nab-paclitaxel,R,Breast,P039,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256550,"P031, Pre-treatment, scRNA-seq",P031,Breast,Immune cells,Pre-treatment,Nab-paclitaxel,NR,Breast,P031,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256551,"P044, Pre-treatment, scRNA-seq",P044,Chest wall,Immune cells,Pre-treatment,Nab-paclitaxel,NR,Chest wall,P044,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256552,"P034, Pre-treatment, scRNA-seq",P034,Breast,Immune cells,Pre-treatment,Nab-paclitaxel,NR,Breast,P034,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256554,"P040, Pre-treatment, scRNA-seq",P040,Breast,Immune cells,Pre-treatment,Nab-paclitaxel,NR,Breast,P040,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256556,"P040-L, Pre-treatment, scRNA-seq",P040,Lymph node,Immune cells,Pre-treatment,Nab-paclitaxel,NR,Lymph node,P040-L,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256558,"P059, Pre-treatment, scRNA-seq",P059,Breast,Immune cells,Pre-treatment,Nab-paclitaxel,NR,Breast,P059,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256560,"P061, Pre-treatment, scRNA-seq",P061,Breast,Immune cells,Pre-treatment,Nab-paclitaxel,NR,Breast,P061,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256565,"P060, Pre-treatment, scRNA-seq",P060,Chest walll,Immune cells,Pre-treatment,Nab-paclitaxel,NR,Chest wall,P060,Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256568,"P054, Pre-treatment, scRNA-seq",P054,Lymph node,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,R,Lymph node,P054,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256570,"P045, Pre-treatment, scRNA-seq",P045,Lymph node,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,R,Lymph node,P045,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256572,"P051, Pre-treatment, scRNA-seq",P051,Breast,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,R,Breast,P051,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256574,"P049, Pre-treatment, scRNA-seq",P049,Breast,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,R,Breast,P049,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256576,"P058, Pre-treatment, scRNA-seq",P058,Breast,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,R,Breast,P058,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256578,"P056, Pre-treatment, scRNA-seq",P056,Breast,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,R,Breast,P056,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256580,"P052, Pre-treatment, scRNA-seq",P052,Breast,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,R,Breast,P052,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256582,"P062, Pre-treatment, scRNA-seq",P062,Lymph node,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,NR,Lymph node,P062,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256583,"P047, Pre-treatment, scRNA-seq",P047,Lymph node,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,NR,Lymph node,P047,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256585,"P053, Pre-treatment, scRNA-seq",P053,Breast,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,NR,Breast,P053,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256587,"P057, Pre-treatment, scRNA-seq",P057,Breast,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,NR,Breast,P057,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256589,"P042, Pre-treatment, scRNA-seq",P042,Breast,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,NR,Breast,P042,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256591,"P055, Pre-treatment, scRNA-seq",P055,Chest wall,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,NR,Chest wall,P055,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256593,"P043, Pre-treatment, scRNA-seq",P043,Chest wall,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,NR,Chest wall,P043,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256594,"P046, Pre-treatment, scRNA-seq",P046,Breast,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,NR,Breast,P046,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737
+GSM8256596,"P035, Pre-treatment, scRNA-seq",P035,Liver,Immune cells,Pre-treatment,Nab-paclitaxel plus Atezolizumab,NR,Liver,P035,anti-PDL1+Chemo,RECIST,GSE266919_GEO_GSM_metadata_PMID39919737

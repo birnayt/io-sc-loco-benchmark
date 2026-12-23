@@ -1,0 +1,12 @@
+patient,tumor_type,treatment,ongoing_vismodegib,prior_treatment,response_raw,response,best_pct_change,scrna_pre_site,scrna_days_pre,scrna_post_site,scrna_days_post,source
+su001,BCC,Pembrolizumab,+,Vismodegib,Yes,R,-81,L arm,"-239, -78",L arm,83,Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su002,BCC,Pembrolizumab,-,Vismodegib,Yes,R,0*,Nose,0,Nose,62,Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su003,BCC,Pembrolizumab,-,Vismodegib,Yes,R,-100,R arm,-243,R chest,"16, 121",Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su004,BCC,Cemiplimab,-,-,Yes,R,-25,Knee,1,Knee,38,Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su005,BCC,Pembrolizumab,-,Vismodegib,No,NR,5,L ear,0,L ear,105,Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su006,BCC,Pembrolizumab,+,Vismodegib,No,NR,-11,R neck,0,R neck,21,Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su007,BCC,Pembrolizumab,-,Vismodegib,No,NR,10,L cheek,-3,L cheek,60,Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su008,BCC,Pembrolizumab,+,Vismodegib,No,NR,0,R arm,-91,R arm,43,Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su009,BCC,Cemiplimab,-,Sonidegib,Yes,R,-62,L forehead,0,L forehead,21,Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su010,BCC,Pembrolizumab,-,-,No,NR,10,R calf,-6,R calf,21,Yost_et_al_NatMed_2019_MOESM2_SuppTable1
+su012,BCC,Cemiplimab,-,Vismodegib,Yes,R,-57,L cheek,0,L cheek,21,Yost_et_al_NatMed_2019_MOESM2_SuppTable1

@@ -1,0 +1,637 @@
+{
+  "schema_version": "1.0.0",
+  "audit_date": "2026-12-22",
+  "study": "study-4a-v2-loco",
+  "verification_method": "Live HTTP HEAD/GET (curl and Node 22 fetch), NCBI GEO SOFT/GSM metadata parsing, and direct download/parsing of small metadata files. Zero login-walled portals used.",
+  "summary": {
+    "tier_1a_cohorts_core": 6,
+    "tier_1a_exploratory": 1,
+    "tier_1a_core_pre_tx_io_patients": 93,
+    "tier_1a_core_pre_tx_all_labeled_patients": 118,
+    "tier_1b_cohorts_pending_table_s1": 9,
+    "tier_2_sensitivity_cohorts": 12,
+    "gated_or_excluded_checked": 25,
+    "open_direct_10x_melanoma_pre_tx_recist_available": false
+  },
+  "tier_1a_open_direct_ready": [
+    {
+      "id": "tnbc_zhang_2021",
+      "accession": "GSE169246",
+      "cancer": "TNBC",
+      "paper": "Zhang et al. 2021, Cancer Cell",
+      "pmid": "34653365",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "outcome_type": "RECIST",
+      "outcome_labels_location": "paper_table_s1_and_local_pilot",
+      "timing": "pre_treatment_and_post_treatment_intratumoral_plus_blood",
+      "pre_tx_tumor_patients": {
+        "io_plus_chemo": 9,
+        "chemo_only_control": 6,
+        "total_pre_tx_tumor": 15,
+        "total_rna_tumor_patients_incl_post_only": 16,
+        "n_r": null,
+        "n_nr": null,
+        "note": "Exact R/NR split resides in Zhang 2021 Table S1 (verified previously in pilot io-sc-audit)."
+      },
+      "confounders": {
+        "sorting_protocol": "CD45+",
+        "biopsy_site_available": true,
+        "biopsy_site_warning": "SEVERE: 9/9 pre-tx anti-PD-L1+chemo samples are metastatic/non-breast (4 lymph_node, 3 chest_wall, 1 liver, 1 lung); 5/6 pre-tx chemo-only samples are primary breast (1 liver).",
+        "treatment_arm": "atezolizumab+paclitaxel vs paclitaxel"
+      },
+      "files": [
+        {
+          "name": "GSE169246_TNBC_RNA.counts.mtx.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169246/suppl/GSE169246_TNBC_RNA.counts.mtx.gz",
+          "http_status": 200,
+          "bytes": 2006028402
+        },
+        {
+          "name": "GSE169246_TNBC_RNA.barcode.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169246/suppl/GSE169246_TNBC_RNA.barcode.tsv.gz",
+          "http_status": 200,
+          "bytes": 2149386
+        },
+        {
+          "name": "GSE169246_TNBC_RNA.feature.tsv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169246/suppl/GSE169246_TNBC_RNA.feature.tsv.gz",
+          "http_status": 200,
+          "bytes": 100694
+        }
+      ],
+      "approx_total_download_gb": 2.01
+    },
+    {
+      "id": "tnbc_cams_2025",
+      "accession": "GSE266919",
+      "cancer": "TNBC",
+      "paper": "CAMS 2025 (distinct patients P031-P062)",
+      "pmid": "39919737",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts_rds_verify_slot",
+      "outcome_type": "RECIST",
+      "outcome_labels_location": "GEO_GSM_metadata",
+      "timing": "pre_treatment_and_post_treatment_intratumoral",
+      "pre_tx_tumor_patients": {
+        "io_plus_chemo": 16,
+        "io_plus_chemo_r": 7,
+        "io_plus_chemo_nr": 9,
+        "chemo_only_control": 12,
+        "chemo_only_r": 5,
+        "chemo_only_nr": 7,
+        "total_pre_tx_tumor": 28,
+        "note": "Disjoint IDs (P031-P062) from GSE169246 (P002-P025). Exclude mouse DSCG/C48-80/Control GSMs. P040 has paired Breast + LN pre-tx biopsies."
+      },
+      "confounders": {
+        "sorting_protocol": "CD45+_immune_subsets_rds",
+        "biopsy_site_available": true,
+        "biopsy_site_distribution_io_arm": { "Breast": 9, "Lymph node": 4, "Chest wall": 2, "Liver": 1 },
+        "treatment_arm": "nab-paclitaxel+atezolizumab vs nab-paclitaxel"
+      },
+      "files": [
+        {
+          "name": "GSE266919_Bcell.rds.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE266nnn/GSE266919/suppl/GSE266919_Bcell.rds.gz",
+          "http_status": 200,
+          "bytes": 290689307
+        },
+        {
+          "name": "GSE266919_CD4Tcell.rds.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE266nnn/GSE266919/suppl/GSE266919_CD4Tcell.rds.gz",
+          "http_status": 200,
+          "bytes": 446613262
+        },
+        {
+          "name": "GSE266919_CD8Tcell.rds.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE266nnn/GSE266919/suppl/GSE266919_CD8Tcell.rds.gz",
+          "http_status": 200,
+          "bytes": 363265144
+        },
+        {
+          "name": "GSE266919_Myeloid.rds.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE266nnn/GSE266919/suppl/GSE266919_Myeloid.rds.gz",
+          "http_status": 200,
+          "bytes": 255365848
+        },
+        {
+          "name": "GSE266919_NKcell.rds.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE266nnn/GSE266919/suppl/GSE266919_NKcell.rds.gz",
+          "http_status": 200,
+          "bytes": 51401445
+        }
+      ],
+      "approx_total_download_gb": 1.41
+    },
+    {
+      "id": "bcc_yost_2019",
+      "accession": "GSE123813_BCC",
+      "cancer": "BCC",
+      "paper": "Yost et al. 2019, Nature Medicine",
+      "pmid": "31359002",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "outcome_type": "RECIST",
+      "outcome_labels_location": "paper_table_s1_and_local_pilot",
+      "timing": "pre_treatment_and_post_treatment_intratumoral",
+      "pre_tx_tumor_patients": {
+        "total_pre_tx_tumor": 11,
+        "patient_ids": ["su001", "su002", "su003", "su004", "su005", "su006", "su007", "su008", "su009", "su010", "su012"],
+        "n_r": null,
+        "n_nr": null,
+        "cells_total": 53030,
+        "cells_pre_tx": 21328
+      },
+      "confounders": {
+        "sorting_protocol": "mixed_explicit_sort_column (CD45+CD3+, CD3-, CD45+CD3-, CD45-CD3-, NA)",
+        "biopsy_site_available": true,
+        "treatment_arm": "anti-PD-1_monotherapy"
+      },
+      "files": [
+        {
+          "name": "GSE123813_bcc_scRNA_counts.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE123nnn/GSE123813/suppl/GSE123813_bcc_scRNA_counts.txt.gz",
+          "http_status": 200,
+          "bytes": 105220738
+        },
+        {
+          "name": "GSE123813_bcc_all_metadata.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE123nnn/GSE123813/suppl/GSE123813_bcc_all_metadata.txt.gz",
+          "http_status": 200,
+          "bytes": 1384659
+        }
+      ],
+      "approx_total_download_gb": 0.11
+    },
+    {
+      "id": "hnscc_imcision_2023",
+      "accession": "GSE232240",
+      "cancer": "HNSCC",
+      "paper": "van der Leun et al. 2023, Cancer Discovery (IMCISION)",
+      "pmid": "37548431",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "outcome_type": "pathologic_response_MPR_pPR",
+      "outcome_labels_location": "GSM7324295_Meta_data_IMCISION.txt.gz",
+      "timing": "pre_treatment_and_on_treatment_intratumoral",
+      "pre_tx_tumor_patients": {
+        "total_pre_tx_tumor": 18,
+        "n_r": 11,
+        "n_nr": 7,
+        "cells_total": 32399,
+        "cells_pre_tx": 15410,
+        "note": "17 nivo+ipi (10 RE, 7 NR) + 1 nivo mono (1 RE). Pat38 has 120 pre-tx cells; all other 17 have 352-2001 pre-tx cells."
+      },
+      "confounders": {
+        "sorting_protocol": "CD45+",
+        "biopsy_site_available": false,
+        "biopsy_site_note": "Primary oral cavity/HNSCC tumors",
+        "treatment_arm": "nivolumab+ipilimumab (n=17) and nivolumab_mono (n=1)"
+      },
+      "files": [
+        {
+          "name": "GSM7324294_Count_data_IMCISION.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7324nnn/GSM7324294/suppl/GSM7324294_Count_data_IMCISION.txt.gz",
+          "http_status": 200,
+          "bytes": 55718680
+        },
+        {
+          "name": "GSM7324295_Meta_data_IMCISION.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7324nnn/GSM7324295/suppl/GSM7324295_Meta_data_IMCISION.txt.gz",
+          "http_status": 200,
+          "bytes": 377958
+        }
+      ],
+      "approx_total_download_gb": 0.06
+    },
+    {
+      "id": "escc_cams_2026",
+      "accession": "GSE314906",
+      "cancer": "ESCC",
+      "paper": "CAMS Phase III Neoadjuvant ESCC 2026",
+      "pmid": "42768014",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_h5ad_verify_X_raw",
+      "outcome_type": "clinical_and_pathologic_TRG_mandard_in_obs",
+      "outcome_labels_location": "GSE314906_whole_obs.csv.gz",
+      "timing": "pre_treatment_baseline_and_on_treatment_intratumoral",
+      "pre_tx_tumor_patients": {
+        "total_baseline_patients": 49,
+        "total_unique_patients": 52,
+        "pd1_plus_chemo_labeled": 32,
+        "pd1_plus_chemo_r": 26,
+        "pd1_plus_chemo_nr": 6,
+        "pd1_chemo_to_chemo_labeled": 7,
+        "pd1_chemo_to_chemo_r": 5,
+        "pd1_chemo_to_chemo_nr": 2,
+        "total_labeled_baseline": 39,
+        "total_labeled_r": 31,
+        "total_labeled_nr": 8,
+        "cells_total": 750132,
+        "cells_baseline": 452491,
+        "note": "Severe class imbalance (3.9:1 R:NR). Confirm prognosis (CR/PR/SD/PD) vs mandard_score alignment before modeling. Subset to Baseline on backed h5ad read."
+      },
+      "confounders": {
+        "sorting_protocol": "unsorted_whole_TME",
+        "biopsy_site_available": true,
+        "biopsy_site_note": "Primary esophagus 16G needle biopsy",
+        "treatment_arm": "PD1+chemo (n=32 labeled baseline) and PD1+chemo->chemo (n=7 labeled baseline)"
+      },
+      "files": [
+        {
+          "name": "GSE314906_whole.h5ad",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE314nnn/GSE314906/suppl/GSE314906_whole.h5ad",
+          "http_status": 200,
+          "bytes": 26801185217
+        },
+        {
+          "name": "GSE314906_whole_obs.csv.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE314nnn/GSE314906/suppl/GSE314906_whole_obs.csv.gz",
+          "http_status": 200,
+          "bytes": 52225040
+        }
+      ],
+      "approx_total_download_gb": 26.85
+    },
+    {
+      "id": "hcc_guo_2025",
+      "accession": "GSE235863",
+      "cancer": "HCC_HBV+",
+      "paper": "Guo et al. 2025, Cancer Cell",
+      "pmid": "39889705",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts_h5ad",
+      "outcome_type": "RECIST",
+      "outcome_labels_location": "GEO_GSM_metadata",
+      "timing": "pre_treatment_and_post_treatment_intratumoral_plus_blood",
+      "pre_tx_tumor_patients": {
+        "total_pre_tx_tumor": 7,
+        "n_r": 4,
+        "n_nr": 3,
+        "r_ids": ["P5 (PR)", "P11 (PR)", "P18 (CR)", "P27 (PR)"],
+        "nr_ids": ["P15 (PD)", "P26 (PD)", "P16 (PD, split CD45+CD8- and CD45+CD3+CD8+)"],
+        "note": "P1 and P3 have post-treatment tumor only. Small n=7 fold; keep flagged as borderline/sensitivity."
+      },
+      "confounders": {
+        "sorting_protocol": "CD45+ (P16 pre-tx split CD8-/CD8+)",
+        "biopsy_site_available": true,
+        "treatment_arm": "anti-PD-1+lenvatinib"
+      },
+      "files": [
+        {
+          "name": "GSE235863_nine_patients_scRNAseq_cd45_raw_counts.h5ad.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235863/suppl/GSE235863_nine_patients_scRNAseq_cd45_raw_counts.h5ad.gz",
+          "http_status": 200,
+          "bytes": 758311089
+        },
+        {
+          "name": "GSE235863_five_patients_scRNAseq_cd8t_raw_counts.h5ad.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235863/suppl/GSE235863_five_patients_scRNAseq_cd8t_raw_counts.h5ad.gz",
+          "http_status": 200,
+          "bytes": 329405958
+        }
+      ],
+      "approx_total_download_gb": 1.09
+    },
+    {
+      "id": "gastric_tokyo_2022_exploratory",
+      "tier_note": "Tier 1A exploratory only (only 2 responders, experimental disulfiram+nivo combo)",
+      "accession": "GSE189926",
+      "cancer": "Gastric",
+      "paper": "Tokyo Univ. Science 2022 (no PMID in GEO)",
+      "pmid": null,
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "outcome_type": "RECIST",
+      "outcome_labels_location": "GEO_GSM_metadata",
+      "timing": "pre_treatment_and_post_treatment_intratumoral",
+      "pre_tx_tumor_patients": {
+        "total_pre_tx_tumor": 12,
+        "evaluable_pre_tx": 9,
+        "n_r": 2,
+        "n_nr": 7,
+        "note": "2 PR (1 dMMR, 1 pMMR), 5 SD, 2 PD; 3 NE excluded (DSF04, DSF05, DSF10)."
+      },
+      "confounders": {
+        "sorting_protocol": "CD45+",
+        "biopsy_site_available": true,
+        "treatment_arm": "disulfiram+nivolumab"
+      },
+      "files": [
+        {
+          "name": "GSE189926_RAW.tar",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE189nnn/GSE189926/suppl/GSE189926_RAW.tar",
+          "http_status": 200,
+          "bytes": 379791360
+        }
+      ],
+      "approx_total_download_gb": 0.38
+    }
+  ],
+  "tier_1b_open_direct_pending_labels": [
+    {
+      "accession": "GSE205506",
+      "cancer": "CRC_dMMR_MSI-H",
+      "pmid": "37172580",
+      "access": "OPEN_DIRECT",
+      "pre_tx_tumor_patients": 10,
+      "outcome_type": "pathologic_pCR",
+      "sorting": "unsorted_whole_TME",
+      "files": [
+        { "name": "GSE205506_RAW.tar", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE205nnn/GSE205506/suppl/GSE205506_RAW.tar", "http_status": 200, "bytes": 1585182720 }
+      ],
+      "blocker": "Needs Cancer Cell 2023 Table S1 for patient-level pCR & anti-PD-1 vs anti-PD-1+celecoxib labels."
+    },
+    {
+      "accession": "GSE236581",
+      "cancer": "CRC",
+      "pmid": "38981439",
+      "access": "OPEN_DIRECT",
+      "pre_tx_tumor_patients": 22,
+      "outcome_type": "pathologic_or_RECIST",
+      "sorting": "unsorted_whole_TME",
+      "files": [
+        { "name": "GSE236581_counts.mtx.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE236nnn/GSE236581/suppl/GSE236581_counts.mtx.gz", "http_status": 200, "bytes": 4232498668 },
+        { "name": "GSE236581_CRC-ICB_metadata.txt.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE236nnn/GSE236581/suppl/GSE236581_CRC-ICB_metadata.txt.gz", "http_status": 200, "bytes": 13343514 },
+        { "name": "GSE236581_barcodes.tsv.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE236nnn/GSE236581/suppl/GSE236581_barcodes.tsv.gz", "http_status": 200, "bytes": 4749382 },
+        { "name": "GSE236581_features.tsv.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE236nnn/GSE236581/suppl/GSE236581_features.tsv.gz", "http_status": 200, "bytes": 249385 }
+      ],
+      "blocker": "Needs Chen 2024 Cancer Cell Table S1 for response & dMMR/pMMR labels."
+    },
+    {
+      "accession": "GSE286827",
+      "cancer": "HNSCC",
+      "pmid": "41045934",
+      "access": "OPEN_DIRECT",
+      "pre_tx_tumor_patients": 28,
+      "outcome_type": "pathologic_regression",
+      "sorting": "verify_in_metadata_rds",
+      "files": [
+        { "name": "GSE286827_countdata_immunecells_broad.rds.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE286nnn/GSE286827/suppl/GSE286827_countdata_immunecells_broad.rds.gz", "http_status": 200, "bytes": 1027087134 },
+        { "name": "GSE286827_metadata_immunecells_broad.rds.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE286nnn/GSE286827/suppl/GSE286827_metadata_immunecells_broad.rds.gz", "http_status": 200, "bytes": 1459325 },
+        { "name": "GSE286827_RAW.tar", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE286nnn/GSE286827/suppl/GSE286827_RAW.tar", "http_status": 200, "bytes": 2688522240 }
+      ],
+      "blocker": "Check metadata_immunecells_broad.rds.gz / Table S1 for response labels."
+    },
+    {
+      "accession": "GSE301741",
+      "cancer": "HNSCC_HPV-",
+      "pmid": "41923630",
+      "access": "OPEN_DIRECT",
+      "pre_tx_tumor_patients": 11,
+      "outcome_type": "pathologic_response",
+      "sorting": "mixed (Unsorted, CD45+, CD45-, CD3+)",
+      "files": [
+        { "name": "GSE301741_RAW.tar", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE301nnn/GSE301741/suppl/GSE301741_RAW.tar", "http_status": 200, "bytes": 614993920 },
+        { "name": "GSE301741_Seurat_Object_QCpass_137020cells_withMetaData.rds", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE301nnn/GSE301741/suppl/GSE301741_Seurat_Object_QCpass_137020cells_withMetaData.rds", "http_status": 200, "bytes": 13264642694 }
+      ],
+      "blocker": "Check .rds metadata / Table S1 for response labels."
+    },
+    {
+      "accession": "GSE246613",
+      "cancer": "TNBC",
+      "pmid": "38194915",
+      "access": "OPEN_DIRECT",
+      "pre_tx_tumor_patients": null,
+      "pre_tx_note": "83 Baseline GSMs across ~40-50 enrolled operable TNBC patients",
+      "outcome_type": "pathologic_pCR_trajectory",
+      "sorting": "unsorted_whole_TME (immune + non_immune h5ad)",
+      "files": [
+        { "name": "GSE246613_PembroRT_immune_R100_final.h5ad.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE246nnn/GSE246613/suppl/GSE246613_PembroRT_immune_R100_final.h5ad.gz", "http_status": 200, "bytes": 1098004740 },
+        { "name": "GSE246613_PembroRT_non_immune_cells.h5ad.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE246nnn/GSE246613/suppl/GSE246613_PembroRT_non_immune_cells.h5ad.gz", "http_status": 200, "bytes": 1552982518 }
+      ],
+      "blocker": "Read .obs inside h5ad.gz / Table S1 for exact evaluable pre-tx patient counts and pCR labels (pembro+RT)."
+    },
+    {
+      "accession": "GSE305078",
+      "cancer": "TNBC",
+      "pmid": "40929245",
+      "access": "OPEN_DIRECT",
+      "pre_tx_tumor_patients": 32,
+      "outcome_type": "anti_PD1_response",
+      "sorting": "verify_in_tar",
+      "files": [
+        { "name": "GSE305078_RAW.tar", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305078/suppl/GSE305078_RAW.tar", "http_status": 200, "bytes": 2072576000 }
+      ],
+      "blocker": "Needs FUSCC Table S1 for response labels (26 early + 6 advanced pre-tx TNBC)."
+    },
+    {
+      "accession": "OMIX005710",
+      "cancer": "ESCC",
+      "pmid": null,
+      "paper": "Ji et al. 2024, Genome Medicine",
+      "access": "OPEN_DIRECT",
+      "pre_tx_tumor_patients": null,
+      "outcome_type": "pathologic_pCR_MPR_IPR",
+      "sorting": "verify_in_tar",
+      "files": [
+        { "name": "OMIX005710-03.tar (sample of 46 open tar files, total 4770.9 MB)", "url": "https://download.cncb.ac.cn/OMIX/OMIX005710/OMIX005710-03.tar", "http_status": 200, "bytes": 142571520 }
+      ],
+      "total_files": 46,
+      "total_bytes_approx": 5002657792,
+      "blocker": "Map HRS sample codes via Ji 2024 Table S1."
+    },
+    {
+      "accession": "GSE317051",
+      "cancer": "RCC_ccRCC_pRCC",
+      "pmid": null,
+      "access": "OPEN_DIRECT",
+      "pre_tx_tumor_patients": 19,
+      "pre_tx_note": "17 ccRCC T0 (15 Ipi+Nivo, 2 Pembro+axi) + 2 papillary T0",
+      "outcome_type": "ICB_response_TBD",
+      "sorting": "verify_in_tar",
+      "files": [
+        { "name": "GSE317051_RAW.tar", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE317nnn/GSE317051/suppl/GSE317051_RAW.tar", "http_status": 200, "bytes": 1917829120 }
+      ],
+      "blocker": "Released Dec 15 2026 without PMID; await/check paper Table S1."
+    },
+    {
+      "accession": "GSE264586",
+      "cancer": "ccRCC",
+      "pmid": "39794332",
+      "access": "OPEN_DIRECT",
+      "pre_tx_tumor_patients": 12,
+      "outcome_type": "RECIST",
+      "sorting": "verify_in_tar",
+      "files": [
+        { "name": "GSE264586_RAW.tar", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE264nnn/GSE264586/suppl/GSE264586_RAW.tar", "http_status": 200, "bytes": 701347840 }
+      ],
+      "blocker": "Needs Table S1 for RECIST labels (sitravatinib+nivo+ipi; multi-site biopsies)."
+    }
+  ],
+  "tier_2_sensitivity_panel": [
+    {
+      "id": "breast_bassez_2021_figshare",
+      "paper": "Bassez et al. 2021, Nature Medicine",
+      "pmid": "33958794",
+      "access": "OPEN_DIRECT_MIRROR_OFFICIAL_PORTAL_GATED",
+      "official_portal_status": "lambrechtslab.sites.vib.be HTTP 403 Cloudflare; biokey.lambrechtslab.org unreachable; EGA EGAS00001004809 GATED",
+      "platform": "10x_UMI_raw_counts_rds_mirror",
+      "outcome_type": "SURROGATE_T_cell_clonal_expansion_E_vs_NE",
+      "files": [
+        { "name": "Bassez.rds (Halter 2026 scECODA Figshare 31456522)", "url": "https://ndownloader.figshare.com/files/62339533", "http_status_get_range": 206, "bytes": 808396756 },
+        { "name": "Bassez_Tcell_data.zip (Figshare 26363827)", "url": "https://ndownloader.figshare.com/files/47900725", "http_status_get_range": 206, "bytes": 161147319 },
+        { "name": "BassezA_2021_33958794_downsampled.rds (Figshare 24867018)", "url": "https://ndownloader.figshare.com/files/43774941", "http_status_get_range": 206, "bytes": 624562453 }
+      ]
+    },
+    {
+      "accession": "GSE120575",
+      "cancer": "Melanoma",
+      "pmid": "30388456",
+      "access": "OPEN_DIRECT",
+      "platform": "Smart-seq2_TPM_only",
+      "outcome_type": "RECIST",
+      "pre_tx_tumor_samples": 19,
+      "pre_tx_r": 9,
+      "pre_tx_nr": 10,
+      "files": [
+        { "name": "GSE120575_Sade_Feldman_melanoma_single_cells_TPM_GEO.txt.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120575/suppl/GSE120575_Sade_Feldman_melanoma_single_cells_TPM_GEO.txt.gz", "http_status": 200, "bytes": 126721504 },
+        { "name": "GSE120575_patient_ID_single_cells.txt.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120575/suppl/GSE120575_patient_ID_single_cells.txt.gz", "http_status": 200, "bytes": 83035 }
+      ]
+    },
+    {
+      "accession": "GSE115978",
+      "cancer": "Melanoma",
+      "pmid": "30388455",
+      "access": "OPEN_DIRECT",
+      "platform": "Smart-seq2_counts_and_TPM",
+      "reason": "Mixed naive/post-ICB, no RECIST labels in GEO",
+      "files": [
+        { "name": "GSE115978_counts.csv.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE115nnn/GSE115978/suppl/GSE115978_counts.csv.gz", "http_status": 200, "bytes": 51508919 },
+        { "name": "GSE115978_tpm.csv.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE115nnn/GSE115978/suppl/GSE115978_tpm.csv.gz", "http_status": 200, "bytes": 238431804 }
+      ]
+    },
+    {
+      "accession": "GSE123813_SCC",
+      "cancer": "SCC",
+      "pmid": "31359002",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "reason": "Only 4 patients (su010, su011, su013, su014); su010 overlaps BCC; T cells only",
+      "files": [
+        { "name": "GSE123813_scc_scRNA_counts.txt.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE123nnn/GSE123813/suppl/GSE123813_scc_scRNA_counts.txt.gz", "http_status": 200, "bytes": 47514459 },
+        { "name": "GSE123813_scc_metadata.txt.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE123nnn/GSE123813/suppl/GSE123813_scc_metadata.txt.gz", "http_status": 200, "bytes": 654637 }
+      ]
+    },
+    {
+      "accession": "GSE200996",
+      "cancer": "HNSCC",
+      "pmid": "35803260",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "reason": "Only 6 pre-tx tumor patients (1 High, 2 Medium, 3 Low); 13 post-tx only",
+      "files": [
+        { "name": "GSE200996_RAW.tar", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200996/suppl/GSE200996_RAW.tar", "http_status": 200, "bytes": 1591296000 },
+        { "name": "GSE200996_CD45.tumor.single.cell.meta.data.txt.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE200nnn/GSE200996/suppl/GSE200996_CD45.tumor.single.cell.meta.data.txt.gz", "http_status": 200, "bytes": 1876097 }
+      ]
+    },
+    {
+      "accession": "GSE179994",
+      "cancer": "NSCLC",
+      "pmid": "35121991",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "reason": "T cells only (150,849 cells); no response labels in GEO",
+      "files": [
+        { "name": "GSE179994_all.Tcell.rawCounts.rds.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE179nnn/GSE179994/suppl/GSE179994_all.Tcell.rawCounts.rds.gz", "http_status": 200, "bytes": 441470188 },
+        { "name": "GSE179994_Tcell.metadata.tsv.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE179nnn/GSE179994/suppl/GSE179994_Tcell.metadata.tsv.gz", "http_status": 200, "bytes": 935774 }
+      ]
+    },
+    {
+      "accession": "GSE207422",
+      "cancer": "NSCLC",
+      "pmid": "36869384",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "reason": "Only 3 pre-tx biopsies (0 MPR/pCR); 12 post-tx surgery samples",
+      "files": [
+        { "name": "GSE207422_NSCLC_scRNAseq_UMI_matrix.txt.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207422/suppl/GSE207422_NSCLC_scRNAseq_UMI_matrix.txt.gz", "http_status": 200, "bytes": 184001817 },
+        { "name": "GSE207422_NSCLC_scRNAseq_metadata.xlsx", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE207nnn/GSE207422/suppl/GSE207422_NSCLC_scRNAseq_metadata.xlsx", "http_status": 200, "bytes": 11323 }
+      ]
+    },
+    {
+      "accession": "GSE176021",
+      "cancer": "NSCLC",
+      "pmid": "34290408",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "reason": "Post-neoadjuvant surgical resection (tumor/normal/LN), not pre-treatment",
+      "files": [
+        { "name": "GSE176021_RAW.tar", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE176nnn/GSE176021/suppl/GSE176021_RAW.tar", "http_status": 200, "bytes": 4350484480 }
+      ]
+    },
+    {
+      "accession": "GSE243013",
+      "cancer": "NSCLC",
+      "pmid": "40147443",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_raw_counts",
+      "reason": "Post-treatment surgical samples only (n=234 patients)",
+      "files": [
+        { "name": "GSE243013_NSCLC_immune_scRNA_counts.mtx.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243013/suppl/GSE243013_NSCLC_immune_scRNA_counts.mtx.gz", "http_status": 200, "bytes": 7123039063 },
+        { "name": "GSE243013_NSCLC_immune_scRNA_metadata.csv.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243013/suppl/GSE243013_NSCLC_immune_scRNA_metadata.csv.gz", "http_status": 200, "bytes": 40701210 }
+      ]
+    },
+    {
+      "accession": "GSE315928",
+      "cancer": "Gastric",
+      "pmid": "42392078",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_h5ad_T_cells_only",
+      "reason": "T cells only, 33 patients, PFS endpoint (slow vs fast progressors)",
+      "files": [
+        { "name": "GSE315928_E12_B.h5ad (sample of 141 files)", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE315nnn/GSE315928/suppl/GSE315928_E12_B.h5ad", "http_status": 200, "bytes": 27845074 }
+      ]
+    },
+    {
+      "accession": "GSE226620",
+      "cancer": "OPSCC",
+      "pmid": "38857913",
+      "access": "OPEN_DIRECT",
+      "platform": "10x_UMI_rds",
+      "reason": "Suspected patient-ID overlap (P18, P20, P23, P25, P27-P32) with GSE200996; 2 R / 8 NR",
+      "files": [
+        { "name": "GSE226620_countdata_immune.rds.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE226nnn/GSE226620/suppl/GSE226620_countdata_immune.rds.gz", "http_status": 200, "bytes": 291614984 },
+        { "name": "GSE226620_metadata_immune_tcr.tsv.gz", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE226nnn/GSE226620/suppl/GSE226620_metadata_immune_tcr.tsv.gz", "http_status": 200, "bytes": 1506667 }
+      ]
+    },
+    {
+      "accession": "GSE302957",
+      "cancer": "NSCLC",
+      "pmid": null,
+      "access": "OPEN_DIRECT",
+      "platform": "10x_snRNA_nuclei",
+      "reason": "Single-nucleus RNA-seq, post-neoadjuvant surgical (only 1 labeled pre-tx)",
+      "files": [
+        { "name": "GSE302957_RAW.tar", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE302nnn/GSE302957/suppl/GSE302957_RAW.tar", "http_status": 200, "bytes": 4112773120 }
+      ]
+    }
+  ],
+  "gated_and_excluded": [
+    { "id": "Bi_2021_ccRCC", "accession": "SCP1288", "status": "GATED", "evidence": "API HTTP/2 401 Unauthorized; download 302 redirect to login" },
+    { "id": "Pozniak_2024_Melanoma", "accession": "EGAS00001006488 / doi:10.48804/GSAXBN", "status": "GATED", "evidence": "KU Leuven RDR and Dataverse API redirect to idp.kuleuven.be Shibboleth SSO; EGA DAC" },
+    { "id": "Franken_2024_HNSCC", "accession": "EGAS50000000037 / zenodo:13144742", "status": "GATED", "evidence": "lambrechtslab.sites.vib.be HTTP/2 403 Cloudflare; Zenodo 13144742 is 0.2 MB code only; EGA DTA" },
+    { "id": "Au_2021_ccRCC", "accession": "EGAS00001005637 / EGAD00001008166", "status": "GATED", "evidence": "EGA DAC controlled access" },
+    { "id": "Wang_Fudan_ESCC", "accession": "OMIX003024", "status": "GATED", "evidence": "NGDC page explicitly states Controlled-access (HGR registration missing)" },
+    { "id": "Krishna_2021_ccRCC", "accession": "PRJNA705464", "status": "EXCLUDED_RAW_SRA", "evidence": "58 SRA runs; no processed UMI count matrix on GEO" },
+    { "id": "GSE243572", "status": "EXCLUDED_PBMC", "evidence": "HCC RENOBATE PBMC only" },
+    { "id": "GSE272347", "status": "EXCLUDED_PBMC", "evidence": "HCC TLS: 7 PBMC + 1 tumor aggregated" },
+    { "id": "GSE272993", "status": "EXCLUDED_PBMC", "evidence": "Melanoma PBMC non-naive CD8 only" },
+    { "id": "GSE270235", "status": "EXCLUDED_PBMC", "evidence": "mTNBC PBMC only" },
+    { "id": "GSE266079", "status": "EXCLUDED_PBMC", "evidence": "Small-cell bladder/prostate PBMC only" },
+    { "id": "GSE316301", "status": "EXCLUDED_PBMC", "evidence": "CRC PBMC only" },
+    { "id": "GSE289084", "status": "EXCLUDED_PBMC", "evidence": "Melanoma PBMC only" },
+    { "id": "GSE324815", "status": "EXCLUDED_PBMC_TINY", "evidence": "3 patients, PBMC multiome" },
+    { "id": "GSE159251", "status": "EXCLUDED_TINY_NO_LABEL", "evidence": "4 naive melanoma patients, no RECIST response" },
+    { "id": "GSE148190", "status": "EXCLUDED_NO_LABEL", "evidence": "Naive melanoma TILs, no ICB response" },
+    { "id": "GSE216069", "status": "EXCLUDED_TINY", "evidence": "Only 1 pre-tx + 2 on-tx KEYNOTE-001 patient" },
+    { "id": "GSE195832", "status": "EXCLUDED_TINY", "evidence": "Only 4 scRNA-seq HNSCC patients" },
+    { "id": "GSE221561", "status": "EXCLUDED_TINY", "evidence": "7 NAT + 2 surgery ESCC" },
+    { "id": "GSE293860", "status": "EXCLUDED_TINY", "evidence": "Only 3 atezolizumab-treated bladder patients" },
+    { "id": "GSE211388", "status": "EXCLUDED_NO_ICB", "evidence": "Untreated bladder TURBT/cystectomy" },
+    { "id": "GSE239676", "status": "EXCLUDED_NO_ICB", "evidence": "Treatment-naive gastric metastasis atlas" },
+    { "id": "GSE313827", "status": "EXCLUDED_CELL_LINE", "evidence": "CAF cell lines (DMSO vs TEADi)" },
+    { "id": "GSE320155", "status": "EXCLUDED_WRONG_STUDY", "evidence": "King's College 2026 healthy/HCC Treg study (not Cappuyns atezo+bev); no ICB outcome" },
+    { "id": "GSE256326", "status": "EXCLUDED_ZERO_VARIANCE", "evidence": "RMC trial halted for futility: 10/10 progressed (0 R)" }
+  ]
+}

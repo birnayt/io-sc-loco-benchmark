@@ -1,0 +1,17 @@
+signature,n_genes,direction,min_cov_frac,mean_cov_frac,min_present
+A::CD274,1,1,1.0,1.0,1
+A::IFNG,1,1,1.0,1.0,1
+A::CXCL13,1,1,1.0,1.0,1
+A::CD8A,1,1,1.0,1.0,1
+A::GZMB,1,1,1.0,1.0,1
+A::MS4A1,1,1,1.0,1.0,1
+A::SPP1,1,-1,1.0,1.0,1
+A::Simple3_IFNG_CXCL13_CD274,3,1,1.0,1.0,3
+B::Ayers_2017_GEP18,18,1,1.0,1.0,18
+B::Chu_2023_TSTR,16,-1,1.0,1.0,16
+B::IRAT_CXCL13_T,20,1,1.0,1.0,20
+B::SadeFeldman_2018_TCF7_vs_Ex,15,1,1.0,1.0,15
+B::TLS_12gene_Bcell,18,1,0.9444444444444444,0.9938271604938271,17
+B::TLS_12chemokine_only,12,1,0.9166666666666666,0.9907407407407407,11
+B::SPP1_TREM2_TAM,16,-1,1.0,1.0,16
+B::Proliferation_MKI67,12,1,1.0,1.0,12

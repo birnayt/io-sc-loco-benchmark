@@ -1,0 +1,29 @@
+{
+  "n_tier1_cohorts": 10,
+  "tier1_cohorts": [
+    "GSE169246_IO",
+    "GSE266919_IO",
+    "GSE123813_BCC",
+    "GSE232240",
+    "GSE314906_IO",
+    "GSE235863",
+    "GSE205506",
+    "GSE236581",
+    "GSE286827",
+    "GSE246613"
+  ],
+  "total_tier1_io_donors": 187,
+  "total_tier1_R": 104,
+  "total_tier1_NR": 83,
+  "balanced_cohorts": [
+    "GSE169246_IO",
+    "GSE266919_IO",
+    "GSE123813_BCC",
+    "GSE232240",
+    "GSE235863",
+    "GSE236581",
+    "GSE286827",
+    "GSE246613"
+  ],
+  "runtime_sec": 117.01
+}

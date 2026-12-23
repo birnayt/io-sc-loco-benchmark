@@ -1,0 +1,29 @@
+patient,time,interval_days,smoking,age,sex,biopsy_site,hpv_p16,stage,arm,tumor_regression_pct,table_ppr_inconsistent_flag,cells_s1_pre,malignant_cells_s1_pre,response,response_raw,endpoint_type,source,pre_gsm
+P1,Pre,29,Current,70,M,Larynx,negative,III,D,20,1,4144,467,NR,reg_20pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730271
+P2,Pre,41,Current,75,M,Oropharynx,positive,II,D+T,5,1,3190,203,NR,reg_5pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730273
+P4,Pre,41,Current,67,M,Larynx,negative,II,D,25,0,2897,2020,NR,reg_25pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730276
+P5,Pre,18,Current,74,M,Hypopharynx,negative,II,D+T,40,0,3456,2367,NR,reg_40pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730278
+P6,Pre,43,Current,60,M,Oropharynx,negative,II,D,35,0,3035,2019,NR,reg_35pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730280
+P8,Pre,23,Current,55,M,Hypopharynx,positive,IVA,D,10,0,2408,610,NR,reg_10pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730282
+P9,Pre,19,Former,53,M,Oropharynx,positive,II,D,15,0,4355,1581,NR,reg_15pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730285
+P11,Pre,21,Former,65,M,Oropharynx,positive,II,D,50,1,2786,43,R,reg_50pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730287
+P12,Pre,14,Current,63,M,Hypopharynx,negative,IVA,D,90,1,1497,1139,R,reg_90pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730289
+P13,Pre,23,Current,53,M,Hypopharynx,negative,IVA,D+T,60,0,3744,1629,R,reg_60pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730291
+P14,Pre,19,Current,58,M,Oropharynx,positive,II,D+T,30,0,2377,146,NR,reg_30pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730293
+P15,Pre,14,Never,59,M,Oropharynx,negative,II,D+T,15,0,1982,282,NR,reg_15pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730295
+P16,Pre,19,Current,52,M,Oropharynx,positive,II,D,40,0,2193,85,NR,reg_40pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730297
+P18,Pre,19,Current,41,M,Oropharynx,positive,II,D+T,35,0,5442,66,NR,reg_35pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730299
+P19,Pre,14,Current,61,M,Larynx,negative,IVA,D+T,10,0,3855,294,NR,reg_10pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730301
+P20,Pre,14,Former,45,M,Oropharynx,positive,II,D+T,50,1,6887,900,R,reg_50pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730303
+P22,Pre,18,Current,41,F,Oral cavity,negative,IVA,D,70,1,6502,634,R,reg_70pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730305
+P23,Pre,48,Never,64,M,Oropharynx,positive,II,D,100,1,5602,906,R,reg_100pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730307
+P24,Pre,17,Never,84,M,Larynx,negative,III,D+T,30,0,3330,524,NR,reg_30pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730309
+P25,Pre,15,Current,62,M,Oropharynx,positive,III,D+T,45,0,5318,897,NR,reg_45pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730311
+P26,Pre,14,Current,45,M,Oral cavity,negative,III,D,45,0,2434,510,NR,reg_45pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730313
+P27,Pre,15,Current,50,M,Oropharynx,positive,III,D,20,0,4420,2854,NR,reg_20pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730315
+P28,Pre,17,Current,68,M,Oropharynx,positive,III,D+T,20,1,2924,497,NR,reg_20pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730317
+P29,Pre,15,Former,47,M,Oropharynx,positive,II,D+T,70,0,4038,1667,R,reg_70pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730319
+P30,Pre,21,Never,68,F,Oropharynx,negative,IVA,D,40,0,5975,2727,NR,reg_40pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730321
+P31,Pre,17,Never,60,M,Oropharynx,positive,III,D+T,40,0,5506,1538,NR,reg_40pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730323
+P32,Pre,14,Current,69,M,Oropharynx,negative,IVA,D+T,20,0,93,0,NR,reg_20pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730325
+P33,Pre,14,Current,57,M,Hypopharynx,negative,III,D+T,20,0,2282,226,NR,reg_20pct,pathologic_regression_ge50,Cha_et_al_CellRepMed_2025_PMC12629806_S2666379125004811_mmc2_TableS1,GSM8730326

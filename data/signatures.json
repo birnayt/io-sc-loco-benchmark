@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "locked_before_analysis": true,
+    "date": "2026-12-22",
+    "note": "Pre-specified fixed literature gene sets & marker definitions locked before computing any cohort AUROCs."
+  },
+  "family_a_single_genes": {
+    "CD274": {"genes": ["CD274"], "direction": 1, "ref": "PD-L1 canonical ICB biomarker"},
+    "IFNG": {"genes": ["IFNG"], "direction": 1, "ref": "IFN-gamma canonical effector cytokine"},
+    "CXCL13": {"genes": ["CXCL13"], "direction": 1, "ref": "B/Tfh/tumor-reactive T chemokine (Zhang 2021, Litchfield 2021)"},
+    "CD8A": {"genes": ["CD8A"], "direction": 1, "ref": "CD8+ T-cell infiltration baseline"},
+    "GZMB": {"genes": ["GZMB"], "direction": 1, "ref": "Cytolytic effector baseline"},
+    "MS4A1": {"genes": ["MS4A1"], "direction": 1, "ref": "CD20 B-cell baseline"},
+    "SPP1": {"genes": ["SPP1"], "direction": -1, "ref": "Immunosuppressive TAM marker (inverted for R prediction)"},
+    "Simple3_IFNG_CXCL13_CD274": {"genes": ["IFNG", "CXCL13", "CD274"], "direction": 1, "ref": "Dead-simple 3-gene parsimony baseline"}
+  },
+  "family_b_published_signatures": {
+    "Ayers_2017_GEP18": {
+      "genes": ["CD3D", "IDO1", "CIITA", "CD3E", "CCL5", "GZMK", "CD2", "HLA-DRA", "CXCL13", "IL2RG", "NKG7", "HLA-E", "CXCR6", "LAG3", "TAGAP", "CXCL10", "STAT1", "GZMB"],
+      "direction": 1,
+      "ref": "Ayers et al. 2017 J Clin Invest (PMID 28650338), 18-gene T cell-inflamed GEP / TIS"
+    },
+    "Chu_2023_TSTR": {
+      "genes": ["HSPA1A", "HSPA1B", "HSP90AA1", "DNAJB1", "HSPH1", "HSPB1", "ZFAND2A", "BAG3", "HSPA6", "HSPE1", "HSPD1", "DEDD2", "UBC", "DNAJA1", "SERPINH1", "HSP90AB1"],
+      "direction": -1,
+      "ref": "Chu et al. 2023 Nat Med (PMID 37248640), T-cell stress response (TSTR) heat-shock program; inverted for R prediction"
+    },
+    "IRAT_CXCL13_T": {
+      "genes": ["CXCL13", "PDCD1", "HAVCR2", "LAG3", "ENTPD1", "ITGAE", "CTLA4", "TIGIT", "TNFRSF9", "GZMB", "PRF1", "IFNG", "TOX", "LAYN", "DUSP4", "VCAM1", "CCL3", "CCL4", "RBPJ", "SNX9"],
+      "direction": 1,
+      "ref": "Tumor-reactive CXCL13+ CD8/CD4 T program (Lowery 2022 Science; Zheng 2021 Science; IRATs Cell Rep Med 2025)"
+    },
+    "SadeFeldman_2018_TCF7_vs_Ex": {
+      "genes_pos": ["TCF7", "IL7R", "CCR7", "SELL", "LEF1", "GPR183", "LTB"],
+      "genes_neg": ["ENTPD1", "HAVCR2", "LAG3", "TOX", "PDCD1", "CD38", "TIGIT", "LAYN"],
+      "direction": 1,
+      "ref": "Sade-Feldman et al. 2018 Cell (PMID 30388456), progenitor memory (TCF7+) minus exhausted/dysfunctional score"
+    },
+    "TLS_12gene_Bcell": {
+      "genes": ["CCL2", "CCL3", "CCL4", "CCL5", "CCL8", "CCL18", "CCL19", "CCL21", "CXCL9", "CXCL10", "CXCL11", "CXCL13", "MS4A1", "CD79A", "CD79B", "BANK1", "CR2", "MZB1"],
+      "direction": 1,
+      "ref": "Coppola/Messina 2011-2012 12-chemokine TLS signature + canonical B-cell/TLS markers (Cabrita 2020 Nature)"
+    },
+    "TLS_12chemokine_only": {
+      "genes": ["CCL2", "CCL3", "CCL4", "CCL5", "CCL8", "CCL18", "CCL19", "CCL21", "CXCL9", "CXCL10", "CXCL11", "CXCL13"],
+      "direction": 1,
+      "ref": "Coppola et al. 2011 Am J Pathol / Messina et al. 2012 Sci Rep exact 12-chemokine TLS score"
+    },
+    "SPP1_TREM2_TAM": {
+      "genes": ["SPP1", "TREM2", "APOE", "C1QA", "C1QB", "C1QC", "FABP5", "GPNMB", "FN1", "MARCO", "CD68", "LGALS3", "MMP9", "MMP12", "VEGFA", "CTSB"],
+      "direction": -1,
+      "ref": "Immunosuppressive lipid-associated/SPP1+ TAM program (Zhang 2020 Cell; Cheng 2021 Cell; Bill 2023 Science); inverted for R prediction"
+    },
+    "Proliferation_MKI67": {
+      "genes": ["MKI67", "TOP2A", "CDK1", "CCNB1", "CCNB2", "BIRC5", "PCNA", "MCM2", "UBE2C", "NUSAP1", "STMN1", "TYMS"],
+      "direction": 1,
+      "ref": "Cell-cycle/proliferation control signature"
+    }
+  },
+  "gene_aliases": {
+    "PD-L1": "CD274",
+    "PDL1": "CD274",
+    "B7-H1": "CD274",
+    "PD-1": "PDCD1",
+    "PD1": "PDCD1",
+    "TIM3": "HAVCR2",
+    "TIM-3": "HAVCR2",
+    "CD39": "ENTPD1",
+    "CD103": "ITGAE",
+    "4-1BB": "TNFRSF9",
+    "CD137": "TNFRSF9",
+    "CD20": "MS4A1",
+    "CD127": "IL7R",
+    "CD62L": "SELL",
+    "CD197": "CCR7",
+    "CD21": "CR2",
+    "C1Q": "C1QA",
+    "OPN": "SPP1",
+    "KI67": "MKI67",
+    "H2AFX": "H2AX",
+    "HIST1H4C": "H4C3",
+    "SEPT7": "SEPTIN7",
+    "MARCH1": "MARCHF1",
+    "H3F3A": "H3-3A",
+    "FAM129A": "NIBAN1",
+    "B3GAT1": "B3GAT1",
+    "TRA": "TRAC",
+    "TRB": "TRBC1"
+  },
+  "lineage_markers": {
+    "T_NK": ["CD3D", "CD3E", "CD3G", "TRAC", "CD2", "NKG7", "GNLY", "KLRD1", "KLRB1", "PRF1"],
+    "CD8_T": ["CD8A", "CD8B", "CD3D", "CD3E", "GZMK", "GZMA", "GZMB", "CCL5"],
+    "CD4_T": ["CD4", "CD3D", "CD3E", "IL7R", "CCR7", "LTB", "TCF7"],
+    "Treg": ["FOXP3", "IL2RA", "IKZF2", "CTLA4", "TIGIT", "TNFRSF4", "TNFRSF18", "BATF"],
+    "NK": ["NKG7", "GNLY", "KLRD1", "KLRF1", "FCGR3A", "NCAM1", "FGFBP2", "TYROBP"],
+    "B_cell": ["MS4A1", "CD79A", "CD79B", "CD19", "BANK1", "PAX5", "VPREB3", "HLA-DRA"],
+    "Plasma": ["MZB1", "SDC1", "IGHG1", "IGHG2", "IGHG3", "IGHG4", "IGHA1", "JCHAIN", "XBP1", "DERL3", "TNFRSF17"],
+    "Myeloid": ["LYZ", "CD14", "CD68", "FCGR3A", "C1QA", "C1QB", "C1QC", "CSF1R", "TYROBP", "FCER1G", "S100A8", "S100A9", "ITGAX", "CLEC9A", "LILRA4"],
+    "Non_immune": ["EPCAM", "KRT8", "KRT18", "KRT19", "KRT5", "KRT14", "CDH1", "COL1A1", "COL1A2", "COL3A1", "DCN", "LUM", "ACTA2", "PECAM1", "VWF", "CLDN5", "PLVAP"]
+  }
+}
