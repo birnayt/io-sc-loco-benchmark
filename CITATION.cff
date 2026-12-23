@@ -6,6 +6,7 @@ authors:
   - family-names: "Rodrigues"
     given-names: "Lucas Farias"
     orcid: "https://orcid.org/0009-0006-5816-4771"
+    email: "research@birnayt.com"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25548308"

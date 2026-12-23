@@ -2,7 +2,7 @@
 
 **Multi-Cancer Donor-Level Leave-One-Cohort-Out (LOCO) Benchmark of Single-Cell Immunotherapy Signatures**
 
-**Author:** Lucas Farias Rodrigues ([ORCID](https://orcid.org/0009-0006-5816-4771))
+**Author:** Lucas Farias Rodrigues ([ORCID](https://orcid.org/0009-0006-5816-4771)) | Correspondence: `research@birnayt.com`
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25548308.svg)](https://doi.org/10.5281/zenodo.25548308)
 
