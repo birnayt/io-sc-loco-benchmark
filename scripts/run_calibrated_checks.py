@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Targeted statistical calibration and reconciliation checks responding to
-adversarial review (Opus REVISE_MAJOR).
+"""Targeted statistical calibration, weighting, and reconciliation checks.
 
 Runs 100% locally on the saved compact donor bundles in
 ../study-4a-v2-loco/processed/ and summary CSVs in data/.
 
-Outputs written to data/extra_checks/opus_revisions/:
+Outputs written to data/extra_checks/calibrated_revisions/:
 1. metade_calibrated_spotlight.csv & metade_calibrated_summary.json
    Exact Welch-Satterthwaite df -> signed normal z (logsf-safe), detection
    filtering (>=25% donors in >=5/9 cohorts), linear CP10k compartment ratios,
@@ -38,7 +37,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 PROC = Path(os.environ.get("LOCO_PROCESSED_DIR", str(REPO_ROOT.parent / "study-4a-v2-loco" / "processed")))
 DATA_RES = REPO_ROOT / "data" / "results"
 DATA_EXT = REPO_ROOT / "data" / "extra_checks"
-OUT = DATA_EXT / "opus_revisions"
+OUT = DATA_EXT / "calibrated_revisions"
 OUT.mkdir(parents=True, exist_ok=True)
 
 with open(REPO_ROOT / "data" / "signatures.json") as f:
@@ -479,7 +478,7 @@ def main() -> None:
     run_b4_calibrated_metade(cmap)
     run_b5_stable_weighting()
     run_m_reconciliations(cmap)
-    print("\n=== OPUS REVISION CHECKS DONE ===")
+    print("\n=== CALIBRATED REVISION CHECKS DONE ===")
 
 
 if __name__ == "__main__":

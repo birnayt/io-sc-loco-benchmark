@@ -2,7 +2,7 @@
 
 **Multi-Cancer Donor-Level Leave-One-Cohort-Out (LOCO) Benchmark of Single-Cell Immunotherapy Signatures**
 
-**Author:** Birnayt
+**Author:** Lucas Farias Rodrigues
 
 This open benchmark evaluates whether published multi-gene immune-state signatures and tested cross-cohort linear/top-K LOCO models outperform single-gene and cell-fraction baselines across **10 independent, open-access, pre-treatment 10x single-cell RNA-seq immunotherapy cohorts** (`187` IO or IO-combination donors: `104 R / 83 NR`, `1,091,107` cells across 6 cancer types), **`25` non-randomized comparator donors** (`148,053` cells, including `18` TNBC chemotherapy-only donors), and **`4` separated Tier 2 sensitivity cohorts** (`7` split bundles, `257,135` cells; **`1,496,295` total harmonized cells**).
 
@@ -75,14 +75,14 @@ This open benchmark evaluates whether published multi-gene immune-state signatur
 
 ## Repository Structure and Reproduction
 
-- [MANUSCRIPT.md](MANUSCRIPT.md): Full preprint-style manuscript (Abstract, Introduction, Results, Discussion, Limitations, 7-point checklist, Methods, Data Availability, verified References).
+- [MANUSCRIPT.md](MANUSCRIPT.md) and [MANUSCRIPT.pdf](MANUSCRIPT.pdf): Full preprint-style manuscript (Abstract, Introduction, Results, Discussion, Limitations, 7-point checklist, Methods, Data Availability, verified References).
 - [data/README.md](data/README.md): Primary cohort URLs, metadata provenance, data-integrity traps, and citation erratum note (`Chu 2023` verified `PMID 37248301`).
 - `data/results/`: Archived Study 4A-v2 summary CSV/JSON tables (`19` files).
 - `data/metadata/`: Verified primary clinical annotation tables (`9` CSVs).
-- `data/extra_checks/`: Phase A extra checks plus `opus_revisions/` calibrated Meta-DE, unified fixed-weight, Holm-Bonferroni, and reconciliation tables.
+- `data/extra_checks/`: Phase A extra checks plus `calibrated_revisions/` calibrated Meta-DE, unified fixed-weight, Holm-Bonferroni, and reconciliation tables.
 - `figures/`: All 5 figures (`300 DPI` PNG and editable vector PDF).
 - `scripts/make_figures.py` and `scripts/verify_numbers.py`: **Run standalone from `data/` inside this repository** on local CPU (`$0` cloud compute).
-- `scripts/run_extra_checks.py` and `scripts/run_opus_fixes.py`: Recompute the Phase A and calibrated revision checks directly from the `30` compact donor bundles (`77.54 MB`, stored locally in the sibling read-only `../study-4a-v2-loco/processed/` directory; set `LOCO_PROCESSED_DIR` if relocated; planned for Zenodo archival with SHA256 checksums upon public preprint release). Raw scRNA-seq matrices (`~46.5 GB`) remain at their original open-access GEO/Figshare URLs listed in [data/README.md](data/README.md).
+- `scripts/run_extra_checks.py` and `scripts/run_calibrated_checks.py`: Recompute the Phase A and calibrated revision checks directly from the `30` compact donor bundles (`77.54 MB`, stored locally in the sibling read-only `../study-4a-v2-loco/processed/` directory; set `LOCO_PROCESSED_DIR` if relocated; planned for Zenodo archival with SHA256 checksums upon public preprint release). Raw scRNA-seq matrices (`~46.5 GB`) remain at their original open-access GEO/Figshare URLs listed in [data/README.md](data/README.md).
 
 ```bash
 # Standalone from this repository (regenerates all 5 figures and verifies numbers/dashes):
@@ -91,7 +91,7 @@ python3 scripts/verify_numbers.py
 
 # Re-run donor-bundle checks (requires ../study-4a-v2-loco/processed/ or LOCO_PROCESSED_DIR):
 python3 scripts/run_extra_checks.py
-python3 scripts/run_opus_fixes.py
+python3 scripts/run_calibrated_checks.py
 ```
 
 ## Related OpenEvidence Pull Requests

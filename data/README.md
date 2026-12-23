@@ -21,7 +21,7 @@ This directory contains lightweight summary tables, locked pre-analysis gene set
   - `metade_compartments_all_genes.csv`, `metade_spotlight_genes.csv`, `metade_compartment_summary.json`, `unsorted_nonimmune_fraction_vs_response.csv`
   - `meta_pooled_mandard12.csv`, `per_cohort_mandard12_all_raw.csv`, `per_cohort_mandard12_tnk_raw.csv`
   - `meta_pooled_familyc_and_anchor.csv`, `per_cohort_familyc_complete_all.csv`, `per_cohort_familyc_complete_imm.csv`, `per_cohort_familyc_complete_tnk.csv`
-  - `opus_revisions/`: Calibrated Welch-df Meta-DE (`metade_calibrated_all_genes.csv`, `metade_calibrated_spotlight.csv`, `metade_calibrated_summary.json`), unified fixed-weight (`w = n`) and Holm-Bonferroni tables (`stable_weighting_and_influence.csv`, `stable_weighting_tnk_tcell_only.csv`, `endpoint_specific_fixed_weights.csv`), cohort endpoint crosstabs (`gse314906_group_mandard_crosstab.csv`, `gse236581_endpoint_crosstab.csv`), signature gene coverage (`signature_coverage_matrix.csv`), `GSE286827` chemistry tests (`gse286827_platform_tests.csv`), and TNBC 10,000-permutation arm-label interaction tests (`tnbc_perm_interaction.csv`) produced by `scripts/run_opus_fixes.py`.
+  - `calibrated_revisions/`: Calibrated Welch-df Meta-DE (`metade_calibrated_all_genes.csv`, `metade_calibrated_spotlight.csv`, `metade_calibrated_summary.json`), unified fixed-weight (`w = n`) and Holm-Bonferroni tables (`stable_weighting_and_influence.csv`, `stable_weighting_tnk_tcell_only.csv`, `endpoint_specific_fixed_weights.csv`), cohort endpoint crosstabs (`gse314906_group_mandard_crosstab.csv`, `gse236581_endpoint_crosstab.csv`), signature gene coverage (`signature_coverage_matrix.csv`), `GSE286827` chemistry tests (`gse286827_platform_tests.csv`), and TNBC 10,000-permutation arm-label interaction tests (`tnbc_perm_interaction.csv`) produced by `scripts/run_calibrated_checks.py`.
 
 ## Open-Access Primary Cohort Sources
 
@@ -70,11 +70,11 @@ All primary cohorts below were verified `HTTP 200` (or `HTTP 206` byte-range `GE
 
 The upstream harmonization, QC, pseudoreplication, and Stage 2 scripts are archived read-only in the sibling `study-4a-v2-loco/` directory (`scripts/download_all.sh`, `scripts/curate_tier1b.py`, `scripts/export_rds_to_mtx.R`, `scripts/harmonize_part1.py`, `scripts/harmonize_gse314906.py`, `scripts/harmonize_tier2.py`, `scripts/run_qc_and_pseudorep.py`, `scripts/stage2_loco_benchmark.py`, and `scripts/extra_audits.py`). Compact donor bundles (`30` bundles, `90` files, `77.54 MB`) reside in `../study-4a-v2-loco/processed/`.
 
-Figure rendering and automated number/dash verification run standalone from `data/` inside this repository. Re-running `scripts/run_extra_checks.py` and `scripts/run_opus_fixes.py` reads the `30` compact donor bundles (`77.54 MB`) in `../study-4a-v2-loco/processed/` (or `LOCO_PROCESSED_DIR`):
+Figure rendering and automated number/dash verification run standalone from `data/` inside this repository. Re-running `scripts/run_extra_checks.py` and `scripts/run_calibrated_checks.py` reads the `30` compact donor bundles (`77.54 MB`) in `../study-4a-v2-loco/processed/` (or `LOCO_PROCESSED_DIR`):
 
 ```bash
 python3 scripts/make_figures.py
 python3 scripts/verify_numbers.py
 python3 scripts/run_extra_checks.py
-python3 scripts/run_opus_fixes.py
+python3 scripts/run_calibrated_checks.py
 ```

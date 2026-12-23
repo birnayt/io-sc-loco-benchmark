@@ -22,7 +22,7 @@ import pandas as pd
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DATA_RES = REPO_ROOT / "data" / "results"
 DATA_EXT = REPO_ROOT / "data" / "extra_checks"
-DATA_OPUS = DATA_EXT / "opus_revisions"
+DATA_CAL = DATA_EXT / "calibrated_revisions"
 FIG_DIR = REPO_ROOT / "figures"
 
 EXPECTED_FIGS = [
@@ -93,7 +93,7 @@ def check_numbers(errors: list[str]) -> None:
             assert_contains(doc, tok, name, errors)
 
     # 2. Unified sample-size-weighted (w=n) primary estimand + Holm + k=10 melanoma sensitivity
-    sw = pd.read_csv(DATA_OPUS / "stable_weighting_and_influence.csv").set_index("signature")
+    sw = pd.read_csv(DATA_CAL / "stable_weighting_and_influence.csv").set_index("signature")
     cx_wn = float(sw.loc["A::CXCL13", "wN_auroc"])
     cx_lo = float(sw.loc["A::CXCL13", "wN_lo"])
     cx_hi = float(sw.loc["A::CXCL13", "wN_hi"])
@@ -107,7 +107,7 @@ def check_numbers(errors: list[str]) -> None:
         assert_contains(manuscript, tok, "MANUSCRIPT.md", errors)
 
     # 3. Co-primary endpoint-specific (w=n) + Mandard12 DL
-    ep = pd.read_csv(DATA_OPUS / "endpoint_specific_fixed_weights.csv")
+    ep = pd.read_csv(DATA_CAL / "endpoint_specific_fixed_weights.csv")
     cx_rec = float(ep[(ep["endpoint_pool"] == "RECIST_k4") & (ep["signature"] == "A::CXCL13")]["wN_auroc"].iloc[0])
     cx_pat = float(ep[(ep["endpoint_pool"] == "Pathologic_Het_Mandard12_k5") & (ep["signature"] == "A::CXCL13")]["wN_auroc"].iloc[0])
     mand = pd.read_csv(DATA_EXT / "meta_pooled_mandard12.csv")
@@ -134,8 +134,8 @@ def check_numbers(errors: list[str]) -> None:
         errors.append(f"[DATA] Found {n_beat} anchor model(s) beating CXCL13 at p<0.05!")
 
     # 5. Calibrated Meta-DE checks (Welch-Satterthwaite df -> signed z)
-    cspot = pd.read_csv(DATA_OPUS / "metade_calibrated_spotlight.csv").set_index("gene")
-    with open(DATA_OPUS / "metade_calibrated_summary.json") as f:
+    cspot = pd.read_csv(DATA_CAL / "metade_calibrated_spotlight.csv").set_index("gene")
+    with open(DATA_CAL / "metade_calibrated_summary.json") as f:
         csum = json.load(f)
     if (csum["imm_fdr05_unfilt"], csum["tnk_fdr05_unfilt"]) != (1, 1):
         errors.append(f"[DATA] Unexpected calibrated Imm/TNK hit counts: {csum}")
@@ -153,10 +153,10 @@ def check_numbers(errors: list[str]) -> None:
     ps = ps[ps["skipped"] == False]
     assert_contains(manuscript, f"{float(ps['null_mean_cell_fdr05_frac'].min()) * 100:.1f}%", "MANUSCRIPT.md", errors)
     assert_contains(manuscript, f"{float(ps['null_mean_cell_fdr05_frac'].max()) * 100:.1f}%", "MANUSCRIPT.md", errors)
-    tperm = pd.read_csv(DATA_OPUS / "tnbc_perm_interaction.csv").set_index("signature")
+    tperm = pd.read_csv(DATA_CAL / "tnbc_perm_interaction.csv").set_index("signature")
     assert_contains(manuscript, f"{float(tperm.loc['A::CXCL13', 'perm_p_two_10k']):.3f}", "MANUSCRIPT.md", errors)
     assert_contains(manuscript, f"{float(tperm.loc['A::FracImm_B_plus_Plasma', 'perm_p_two_10k']):.3f}", "MANUSCRIPT.md", errors)
-    pt = pd.read_csv(DATA_OPUS / "gse286827_platform_tests.csv").set_index("signature")
+    pt = pd.read_csv(DATA_CAL / "gse286827_platform_tests.csv").set_index("signature")
     assert_contains(manuscript, f"{float(pt.loc['A::CXCL13', 'p_two']):.3f}", "MANUSCRIPT.md", errors)
 
     if "37248640" in readme or "37248640" in manuscript:

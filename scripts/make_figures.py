@@ -797,10 +797,10 @@ def make_fig4() -> None:
 def make_fig5() -> None:
     ps = pd.read_csv(DATA_RES / "pseudoreplication_audit.csv")
     ps = ps[ps["skipped"] == False].sort_values("n_donors", ascending=True).reset_index(drop=True)
-    opus_dir = DATA_EXT / "opus_revisions"
-    md = pd.read_csv(opus_dir / "metade_calibrated_all_genes.csv")
-    spot = pd.read_csv(opus_dir / "metade_calibrated_spotlight.csv").set_index("gene")
-    with open(opus_dir / "metade_calibrated_summary.json") as f:
+    cal_dir = DATA_EXT / "calibrated_revisions"
+    md = pd.read_csv(cal_dir / "metade_calibrated_all_genes.csv")
+    spot = pd.read_csv(cal_dir / "metade_calibrated_spotlight.csv").set_index("gene")
+    with open(cal_dir / "metade_calibrated_summary.json") as f:
         msum = json.load(f)
 
     fig = plt.figure(figsize=(16.5, 6.9))
