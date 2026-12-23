@@ -82,7 +82,7 @@ This open benchmark evaluates whether published multi-gene immune-state signatur
 - `data/extra_checks/`: Phase A extra checks plus `calibrated_revisions/` calibrated Meta-DE, unified fixed-weight, Holm-Bonferroni, and reconciliation tables.
 - `figures/`: All 5 figures (`300 DPI` PNG and editable vector PDF).
 - `scripts/make_figures.py` and `scripts/verify_numbers.py`: **Run standalone from `data/` inside this repository** on local CPU (`$0` cloud compute).
-- `scripts/run_extra_checks.py` and `scripts/run_calibrated_checks.py`: Recompute the Phase A and calibrated revision checks directly from the `30` compact donor bundles (`77.54 MB`, stored locally in the sibling read-only `../study-4a-v2-loco/processed/` directory; set `LOCO_PROCESSED_DIR` if relocated; planned for Zenodo archival with SHA256 checksums upon public preprint release). Raw scRNA-seq matrices (`~46.5 GB`) remain at their original open-access GEO/Figshare URLs listed in [data/README.md](data/README.md).
+- `scripts/run_extra_checks.py` and `scripts/run_calibrated_checks.py`: Recompute the Phase A and calibrated revision checks directly from the `30` compact donor bundles (`77.54 MB` uncompressed; packaged as `io-sc-loco-benchmark-donor-bundles-v1.0.0.tar.gz` with `SHA256SUMS.txt` in the `v1.0.0` GitHub Release assets; extract and point `LOCO_PROCESSED_DIR` to `processed/`). Raw scRNA-seq matrices (`~46.5 GB`) remain at their original open-access GEO/Figshare URLs listed in [data/README.md](data/README.md).
 
 ```bash
 # Standalone from this repository (regenerates all 5 figures and verifies numbers/dashes):
